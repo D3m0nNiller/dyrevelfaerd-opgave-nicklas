@@ -1,6 +1,5 @@
 import Image from 'next/image'
-import React from 'react'
-import logo3 from "@/dyrevelfaerdResource/logo.png"
+import logo from "@/dyrevelfaerdResource/logo.png"
 import Link from 'next/link'
 
 export default function Header() {
@@ -8,7 +7,7 @@ export default function Header() {
         <header>
             <div>
                 <Image
-                    src={logo3}
+                    src={logo}
                     alt='Logo'
                 />
                 <h2>Foreningen for Dyrevelfærd</h2>
