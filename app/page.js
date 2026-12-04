@@ -1,7 +1,9 @@
+import DyrINoed from "@/components/DyrINoed";
 import Foreningen from "@/components/Foreningen";
 import InformationBlocks from "@/components/InformationBlocks";
 import Nyhedsbrev from "@/components/Nyhedsbrev";
 import kittens from "@/dyrevelfaerdResource/header/kittens.jpg"
+import hjaelpDyr from "@/dyrevelfaerdResource/help/save.jpg"
 
 const informationArray = [
   {
@@ -29,6 +31,7 @@ export default function Home() {
       <Foreningen headline="Foreningen for Dyrevelfærd" paragraph="Vi specialiserer os i dyrevelfærd" image={kittens} />
       <InformationBlocks informationArray={informationArray} />
       <Nyhedsbrev headline="Tilmeld dig vores nyhedsbrev" paragraph="Få inspiration og nyheder om dyrevelfærd og vores arbejde, direkte i din indbakke" firstInput="Navn" secondInput="Email" button="Tilmeld" />
+      <DyrINoed headline="Står du med et dyr i nød?" paragraph="Ring til Dyrenes Vagtcentral på 1812 og få råd og hjælp og håndtering af dyr." image={hjaelpDyr} imageAlt="Hjælpene hånd til et dyr i nød" />
     </>
   );
 }
