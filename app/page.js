@@ -1,9 +1,10 @@
-
+import Foreningen from "@/components/Foreningen";
+import kittens from "@/dyrevelfaerdResource/header/kittens.jpg"
 
 export default function Home() {
   return (
     <>
-      <h1>placeholder</h1>
+      <Foreningen headline="Foreningen for Dyrevelfærd" paragraph="Vi specialiserer os i dyrevelfærd" image={kittens} />
     </>
   );
 }
