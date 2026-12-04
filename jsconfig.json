@@ -1,7 +1,12 @@
 {
   "compilerOptions": {
     "paths": {
-      "@/*": ["./*"]
+      "@/*": [
+        "./*"
+      ],
+      "@/dyrevelfaerdResource/*": [
+        "./dyrevelfaerd_content/content/*"
+      ]
     }
   }
 }
