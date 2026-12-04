@@ -1,7 +1,7 @@
 import Image from 'next/image'
 import React from 'react'
 
-export default function Foreningen({ headline, paragraph, image }) {
+export default function Foreningen({ headline, paragraph, image, imgAlt }) {
     return (
         <>
             <section>
@@ -18,7 +18,7 @@ export default function Foreningen({ headline, paragraph, image }) {
                 <div>
                     <Image
                         src={image}
-                        alt='Kittens'
+                        alt={imgAlt}
                     />
                 </div>
             </section>

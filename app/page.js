@@ -28,7 +28,7 @@ const informationArray = [
 export default function Home() {
   return (
     <>
-      <Foreningen headline="Foreningen for Dyrevelfærd" paragraph="Vi specialiserer os i dyrevelfærd" image={kittens} />
+      <Foreningen headline="Foreningen for Dyrevelfærd" paragraph="Vi specialiserer os i dyrevelfærd" image={kittens} imgAlt="Kittens" />
       <InformationBlocks informationArray={informationArray} />
       <Nyhedsbrev headline="Tilmeld dig vores nyhedsbrev" paragraph="Få inspiration og nyheder om dyrevelfærd og vores arbejde, direkte i din indbakke" firstInput="Navn" secondInput="Email" button="Tilmeld" />
       <DyrINoed headline="Står du med et dyr i nød?" paragraph="Ring til Dyrenes Vagtcentral på 1812 og få råd og hjælp og håndtering af dyr." image={hjaelpDyr} imageAlt="Hjælpene hånd til et dyr i nød" />
