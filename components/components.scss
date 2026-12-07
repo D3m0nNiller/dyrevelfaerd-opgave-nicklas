@@ -1,5 +1,6 @@
 $navigation__: ".navigation__";
 $foreningen__: ".foreningen__";
+$information__: ".information__";
 
 #{$navigation__} {
     display: grid;
@@ -76,4 +77,28 @@ $foreningen__: ".foreningen__";
         object-fit: none;
     }
 
+}
+
+#{$information__} {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.4em;
+    width: 90%;
+    margin: auto;
+
+    #{$information__}block {
+        background-color: #fff;
+        border-radius: 1em;
+        padding: 1em;
+
+        #{$information__}header {
+            font-size: 1.6rem;
+            font-weight: bold;
+        }
+
+        #{$information__}paragraph {
+            margin-top: 1em;
+            margin-bottom: 2em;
+        }
+    }
 }
