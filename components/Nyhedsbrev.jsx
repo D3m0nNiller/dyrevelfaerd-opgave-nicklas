@@ -6,7 +6,7 @@ export default function Nyhedsbrev({ headline, paragraph, firstInput, secondInpu
     return (
         <>
             <section className='nyhedsbrev__'>
-                <div>
+                <div className='nyhedsbrev__textBox'>
                     <h2 className='nyhedsbrev__header'>
                         {headline}
                     </h2>
@@ -16,7 +16,7 @@ export default function Nyhedsbrev({ headline, paragraph, firstInput, secondInpu
                     </p>
                 </div>
 
-                <div>
+                <div className='nyhedsbrev__formBox'>
                     <form noValidate className='nyhedsbrev__form'>
                         <input type="text" name={firstInput} id={firstInput} placeholder={firstInput} />
                         <input type="email" name={secondInput} id={secondInput} placeholder={secondInput} />

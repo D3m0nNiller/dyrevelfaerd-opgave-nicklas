@@ -1,16 +1,19 @@
 import React from 'react'
+import FetchData from './FetchComponent/FetchData'
 
-export default function InformationBlocks({ informationArray }) {
+export default async function InformationBlocks() {
+    "use cache"
+
+    const data = await FetchData("http://localhost:4000/api/v1/abouts")
 
     return (
         <>
             <section className='information__'>
-                {informationArray.map((block, index) => {
+                {data.map((about) => {
                     return (
-                        <div key={index} className='information__block'>
-                            {block.header && <h1 className='information__header'>{block.header}</h1>}
-                            {block.paragaph && <p className='information__paragraph'>{block.paragaph}</p>}
-                            {block.paragaph2 && <p className='information__paragraph'>{block.paragaph2}</p>}
+                        <div key={about.id} className='information__block'>
+                            <h1 className='information__header'>{about.title}</h1>
+                            <p className='information__paragraph'>{about.content}</p>
                         </div>
                     )
                 })}

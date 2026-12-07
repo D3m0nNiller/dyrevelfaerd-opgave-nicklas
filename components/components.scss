@@ -1,6 +1,7 @@
 $navigation__: ".navigation__";
 $foreningen__: ".foreningen__";
 $information__: ".information__";
+$nyhedsbrev___: ".nyhedsbrev__";
 
 #{$navigation__} {
     display: grid;
@@ -99,6 +100,46 @@ $information__: ".information__";
         #{$information__}paragraph {
             margin-top: 1em;
             margin-bottom: 2em;
+        }
+    }
+}
+
+#{$nyhedsbrev___} {
+    margin: auto;
+    width: 90%;
+    background-color: #E6EDDF;
+    border-radius: 1em;
+    padding: 1em;
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
+    grid-template-rows: repeat(1, 1fr);
+
+    #{$nyhedsbrev___}textBox {
+        grid-column: 1/3;
+    }
+
+    #{$nyhedsbrev___}formBox {
+        grid-column: -4/-1;
+        align-self: center;
+
+
+        #{$nyhedsbrev___}form {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 1em;
+
+            input {
+                background-color: #fff;
+                padding: 0.6em;
+                border-radius: 0.7em;
+                border: solid 1px #CCCCCC;
+            }
+
+            button {
+                background-color: #193F32;
+                color: #fff;
+                border-radius: 3em;
+            }
         }
     }
 }
