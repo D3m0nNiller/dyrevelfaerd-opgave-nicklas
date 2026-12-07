@@ -4,18 +4,18 @@ import React from 'react'
 export default function Foreningen({ headline, paragraph, image, imgAlt }) {
     return (
         <>
-            <section>
+            <section className='foreningen__'>
                 <div>
-                    <h1>
+                    <h1 className='foreningen__header'>
                         {headline}
                     </h1>
 
-                    <p>
+                    <p className='foreningen__paragraph'>
                         {paragraph}
                     </p>
                 </div>
 
-                <div>
+                <div className='foreningen__image'>
                     <Image
                         src={image}
                         alt={imgAlt}
