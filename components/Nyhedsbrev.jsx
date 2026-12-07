@@ -1,3 +1,5 @@
+"use client"
+
 import React from 'react'
 
 export default function Nyhedsbrev({ headline, paragraph, firstInput, secondInput, button }) {
