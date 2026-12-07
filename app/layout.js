@@ -2,6 +2,7 @@ import { Inter, Inter_Tight } from "next/font/google";
 import "./globals.css";
 import Footer from "@/components/Footer";
 import Header from "@/components/Header";
+import "../components/components.scss"
 
 const geistSans = Inter({
   variable: "--font-inter-sans",

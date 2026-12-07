@@ -1,4 +1,5 @@
 $navigation__: ".navigation__";
+$foreningen__: ".foreningen__";
 
 #{$navigation__} {
     display: grid;
@@ -39,8 +40,40 @@ $navigation__: ".navigation__";
                 text-decoration: underline;
                 text-decoration-thickness: 2px;
                 text-underline-position: under;
+                text-decoration-color: #193F32;
             }
 
         }
     }
+}
+
+#{$foreningen__} {
+    display: flex;
+    background-color: #E6EDDF;
+    border-radius: 1em;
+
+    #{$foreningen__}textBox,
+    #{$foreningen__}image {
+        flex: 1;
+        padding: 1em 0em 0em 1em;
+
+        #{$foreningen__}header {
+            font-size: 3.4rem;
+            font-weight: bold;
+            color: #193F32;
+        }
+
+        #{$foreningen__}paragraph {
+            font-size: 1.3rem;
+            color: #41574C;
+        }
+    }
+
+    #{$foreningen__}image img {
+        border-top-right-radius: 1em;
+        border-bottom-right-radius: 1em;
+        object-position: -180px;
+        object-fit: none;
+    }
+
 }
