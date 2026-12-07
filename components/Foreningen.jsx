@@ -5,7 +5,7 @@ export default function Foreningen({ headline, paragraph, image, imgAlt }) {
     return (
         <>
             <section className='foreningen__'>
-                <div>
+                <div className='foreningen__textBox'>
                     <h1 className='foreningen__header'>
                         {headline}
                     </h1>
