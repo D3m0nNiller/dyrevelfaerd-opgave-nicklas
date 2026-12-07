@@ -4,6 +4,7 @@ import InformationBlocks from "@/components/InformationBlocks";
 import Nyhedsbrev from "@/components/Nyhedsbrev";
 import kittens from "@/dyrevelfaerdResource/header/kittens.jpg"
 import hjaelpDyr from "@/dyrevelfaerdResource/help/save.jpg"
+import { metadata } from "./layout";
 
 const informationArray = [
   {
