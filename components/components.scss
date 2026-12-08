@@ -142,6 +142,10 @@ $moreInformation__: ".moreInformation__";
         border-radius: 1em;
         padding: 1em;
 
+        img {
+            margin-bottom: 1em;
+        }
+
         #{$information__}header {
             font-size: 1.6rem;
             font-weight: bold;
@@ -151,6 +155,13 @@ $moreInformation__: ".moreInformation__";
             margin-top: 1em;
             margin-bottom: 2em;
             white-space: pre-line;
+        }
+
+        #{$information__}extra {
+            background-color: #E6EDDF;
+            color: #41574C;
+            padding: 1em;
+            border-radius: 0.7em;
         }
     }
 }
