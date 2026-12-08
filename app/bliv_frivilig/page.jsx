@@ -18,9 +18,11 @@ export default async function page() {
         <>
             <DyrINoed headline="Står du med et dyr i nød" paragraph="Ring til Dyrenes Vagtcentral på 1812 og få råd og hjælp håndering af dyr." imageLink={dyrINoed.url} imageAlt="Hjælpene hånd til et dyr i nød" imageWidth={dyrINoed.width} imageHeight={dyrINoed.height} />
 
+
             <section className="information__">
+                <h1 className='information__blivFrivillig'>Bliv frivillig</h1>
                 {volunteers.map(volunter => (
-                    <InformationBlocks key={volunter.id} img={true} imgLink={volunter.asset.url} imgAlt="A Volunter" imgHeight={volunter.asset.height} imgWidth={volunter.asset.width} title={volunter.title} content={volunter.content} extra={volunter.extra} />
+                    <InformationBlocks key={volunter.id} headline="Bliv frivillig" img={true} imgLink={volunter.asset.url} imgAlt="A Volunter" imgHeight={volunter.asset.height} imgWidth={volunter.asset.width} title={volunter.title} content={volunter.content} extra={volunter.extra} />
                 ))}
             </section>
 

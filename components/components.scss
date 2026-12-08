@@ -137,6 +137,12 @@ $adopt__: ".adopt__";
     gap: 1.4em;
     width: 90%;
 
+    #{$information__}blivFrivillig {
+        grid-column: 1/-1;
+        font-size: 2.6em;
+        font-weight: bold;
+        color: #193F32;
+    }
 
     #{$information__}block {
         background-color: #fff;
@@ -145,6 +151,7 @@ $adopt__: ".adopt__";
 
         img {
             margin-bottom: 1em;
+            border-radius: 1em;
         }
 
         #{$information__}header {
