@@ -4,6 +4,7 @@ import FetchData from '@/components/FetchComponent/FetchData'
 import InformationBlocks from '@/components/InformationBlocks'
 import Nyhedsbrev from '@/components/Nyhedsbrev'
 import SeeMore from '@/components/SeeMore'
+import Head from 'next/head'
 import React from 'react'
 
 
@@ -18,6 +19,10 @@ export default async function page() {
 
     return (
         <>
+            <Head>
+                <title>Adopter</title>
+            </Head>
+
             <AdoptAnimal headline={adopt.title} paragraph={adopt.content} adoptLink={adopt.asset.url} adoptAlt="Adopter et internatdyr" adoptHeight={adopt.asset.height} adoptWidth={adopt.asset.width} />
 
             <section className="information__">
