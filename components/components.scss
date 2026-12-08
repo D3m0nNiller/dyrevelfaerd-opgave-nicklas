@@ -150,12 +150,14 @@ $adopt__: ".adopt__";
         #{$information__}header {
             font-size: 1.6rem;
             font-weight: bold;
+            color: #193F32;
         }
 
         #{$information__}paragraph {
             margin-top: 1em;
             margin-bottom: 2em;
             white-space: pre-line;
+            color: #41574C;
         }
 
         #{$information__}extra {
@@ -229,14 +231,14 @@ $adopt__: ".adopt__";
         padding: 1em;
 
         #{$dyrenoed__}header {
-            font-size: 4em;
+            font-size: 3em;
             font-weight: bold;
         }
 
         #{$dyrenoed__}paragraph {
             color: #F7F6EF;
-            font-size: 1.7em;
-            max-width: 70%;
+            font-size: 1em;
+            max-width: 40%;
         }
     }
 
