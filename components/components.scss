@@ -5,6 +5,7 @@ $information__: ".information__";
 $nyhedsbrev___: ".nyhedsbrev__";
 $dyrenoed__: ".dyrenoed__";
 $moreInformation__: ".moreInformation__";
+$adopt__: ".adopt__";
 
 //Header-----------------------------------------------------------------------------
 #{$navigation__} {
@@ -246,6 +247,39 @@ $moreInformation__: ".moreInformation__";
             border-top-right-radius: 1em;
             border-bottom-right-radius: 1em;
 
+        }
+    }
+}
+
+#{$adopt__} {
+    background-color: #E6EDDF;
+    display: flex;
+    border-radius: 1em;
+    width: 90%;
+
+    #{$adopt__}textBox {
+        flex: 2;
+        padding: 1em;
+
+        #{$adopt__}header {
+            font-size: 3em;
+            font-weight: bold;
+            color: #193F32;
+        }
+
+        #{$adopt__}paragraph {
+            font-size: 1em;
+            max-width: 70%;
+            color: #41574C;
+        }
+    }
+
+    #{$adopt__}image {
+        flex: 1;
+
+        img {
+            border-top-right-radius: 1em;
+            border-bottom-right-radius: 1em;
         }
     }
 }
