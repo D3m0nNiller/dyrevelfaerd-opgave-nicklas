@@ -14,24 +14,24 @@ export default function Footer() {
                     <p className='moreInformation__paragraph'>CVR: 22336187</p>
                     <p className='moreInformation__paragraph'>Husk at du kan få fradrag for donationer på op til 16.600kr.</p>
                 </div>
+            </div>
 
-                <div className="moreInformation__partnere">
-                    <h1 className='moreInformation__header'>
-                        Partnere
-                    </h1>
+            <div className="moreInformation__partnere">
+                <h1 className='moreInformation__header'>
+                    Partnere
+                </h1>
 
-                    <div className="moreInformation__partnerenNavne">
-                        <p className='moreInformation__paragraph'>Anime</p>
-                        <p className='moreInformation__paragraph'>World Animal Protection</p>
-                        <p className='moreInformation__paragraph'>Fødevarestyrelsen</p>
-                        <p className='moreInformation__paragraph'>Faktalink</p>
-                    </div>
+                <div className="moreInformation__partnereNavne">
+                    <p className='moreInformation__paragraph'>Anime</p>
+                    <p className='moreInformation__paragraph'>World Animal Protection</p>
+                    <p className='moreInformation__paragraph'>Fødevarestyrelsen</p>
+                    <p className='moreInformation__paragraph'>Faktalink</p>
                 </div>
             </div>
 
-            <div className="moreInformation__copyright">
+            <p className="moreInformation__copyright">
                 &copy; 2024 - Foreningen for Dyrevelfærd
-            </div>
+            </p>
         </footer>
     )
 }

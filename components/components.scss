@@ -10,6 +10,8 @@ $moreInformation__: ".moreInformation__";
 #{$navigation__} {
     display: grid;
     grid-template-columns: repeat(5, 1fr);
+    margin: auto;
+    width: 97%;
 
     #{$navigation__}image {
         display: grid;
@@ -54,7 +56,46 @@ $moreInformation__: ".moreInformation__";
 }
 
 //Footer------------------------------------------------------------------
+#{$moreInformation__} {
+    display: grid;
+    background-color: #193F32;
+    color: #fff;
+    grid-template-columns: repeat(2, 1fr);
+    padding: 2em 6em;
 
+    #{$moreInformation__}kontakt {
+        place-self: center;
+
+        #{$moreInformation__}header {
+            font-size: 1.5em;
+            font-weight: bold;
+        }
+
+        #{$moreInformation__}adress {
+            margin-top: 1em;
+            color: #F7F6EF;
+        }
+    }
+
+    #{$moreInformation__}partnere {
+        place-self: center;
+
+        #{$moreInformation__}header {
+            font-size: 1.5em;
+            font-weight: bold;
+        }
+
+        #{$moreInformation__}partnereNavne {
+            margin-top: 1em;
+            color: #F7F6EF;
+        }
+    }
+
+    #{$moreInformation__}copyright {
+        margin-left: 14.6%;
+        margin-top: 8em;
+    }
+}
 
 //Home Page-----------------------------------------------------------------
 
@@ -62,6 +103,7 @@ $moreInformation__: ".moreInformation__";
     display: flex;
     background-color: #E6EDDF;
     border-radius: 1em;
+    width: 90%;
 
     #{$foreningen__}textBox,
     #{$foreningen__}image {
@@ -94,7 +136,7 @@ $moreInformation__: ".moreInformation__";
     grid-template-columns: repeat(3, 1fr);
     gap: 1.4em;
     width: 90%;
-    margin: auto;
+
 
     #{$information__}block {
         background-color: #fff;
@@ -114,7 +156,6 @@ $moreInformation__: ".moreInformation__";
 }
 
 #{$nyhedsbrev___} {
-    margin: auto;
     width: 90%;
     background-color: #E6EDDF;
     border-radius: 1em;
@@ -169,6 +210,7 @@ $moreInformation__: ".moreInformation__";
     background-color: #193F32;
     color: #fff;
     border-radius: 1em;
+    width: 90%;
 
     #{$dyrenoed__}textBox {
         flex: 2;
@@ -194,4 +236,8 @@ $moreInformation__: ".moreInformation__";
             border-bottom-right-radius: 1em;
         }
     }
+}
+
+section {
+    margin: 1.6em auto !important;
 }
