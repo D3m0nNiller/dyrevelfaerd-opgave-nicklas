@@ -1,6 +1,6 @@
 import Image from 'next/image'
 import React from 'react'
-import FetchData from './FetchComponent/FetchData'
+import FetchData from '../FetchComponent/FetchData'
 
 export default async function DyrINoed({ headline, paragraph, imageAlt }) {
     "use cache"

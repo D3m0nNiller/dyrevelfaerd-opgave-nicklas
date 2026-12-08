@@ -1,7 +1,7 @@
-import DyrINoed from "@/components/DyrINoed";
-import Foreningen from "@/components/Foreningen";
-import InformationBlocks from "@/components/InformationBlocks";
-import Nyhedsbrev from "@/components/Nyhedsbrev";
+import DyrINoed from "@/components/homePage/DyrINoed";
+import Foreningen from "@/components/homePage/Foreningen";
+import InformationBlocks from "@/components/homePage/InformationBlocks";
+import Nyhedsbrev from "@/components/homePage/Nyhedsbrev";
 
 
 export default function Home() {

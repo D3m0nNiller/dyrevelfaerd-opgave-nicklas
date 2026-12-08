@@ -1,5 +1,5 @@
 import React from 'react'
-import FetchData from './FetchComponent/FetchData'
+import FetchData from '../FetchComponent/FetchData'
 
 export default async function InformationBlocks() {
     "use cache"
