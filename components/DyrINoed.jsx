@@ -1,11 +1,8 @@
 import Image from 'next/image'
 import React from 'react'
-import FetchData from '../FetchComponent/FetchData'
 
-export default async function DyrINoed({ headline, paragraph, imageAlt }) {
-    "use cache"
 
-    const data = await FetchData("http://localhost:4000/api/v1/assets/12")
+export default async function DyrINoed({ headline, paragraph, imageLink, imageAlt, imageWidth, imageHeight }) {
 
     return (
         <>
@@ -17,10 +14,10 @@ export default async function DyrINoed({ headline, paragraph, imageAlt }) {
 
                 <div className='dyrenoed__image'>
                     <Image
-                        src={data.url}
+                        src={imageLink}
                         alt={imageAlt}
-                        width={data.width}
-                        height={data.height}
+                        width={imageWidth}
+                        height={imageHeight}
                     />
                 </div>
             </section>
