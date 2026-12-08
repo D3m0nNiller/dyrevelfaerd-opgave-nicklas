@@ -19,14 +19,14 @@ export default async function Foreningen({ imgAlt }) {
                     </p>
                 </div>
 
-                <div className='foreningen__image'>
+                <figure className='foreningen__image'>
                     <Image
                         src={data.asset.url}
                         alt={imgAlt}
                         width={data.asset.width}
                         height={data.asset.height}
                     />
-                </div>
+                </figure>
             </section>
         </>
     )

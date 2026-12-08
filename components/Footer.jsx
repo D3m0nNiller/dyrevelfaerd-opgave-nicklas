@@ -2,34 +2,34 @@ import React from 'react'
 
 export default function Footer() {
     return (
-        <footer>
-            <div className="kontakt">
-                <h2>
+        <footer className='moreInformation__'>
+            <div className="moreInformation__kontakt">
+                <h1 className='moreInformation__header'>
                     Kontakt
-                </h2>
+                </h1>
 
-                <div className="kotakt_information">
-                    <p>Torvesøvej 22, 1.</p>
-                    <p>1131 København K</p>
-                    <p>CVR: 22336187</p>
-                    <p>Husk at du kan få fradrag for donationer på op til 16.600kr.</p>
+                <div className="moreInformation__adress">
+                    <p className='moreInformation__paragraph'>Torvesøvej 22, 1.</p>
+                    <p className='moreInformation__paragraph'>1131 København K</p>
+                    <p className='moreInformation__paragraph'>CVR: 22336187</p>
+                    <p className='moreInformation__paragraph'>Husk at du kan få fradrag for donationer på op til 16.600kr.</p>
                 </div>
 
-                <div className="partnere">
-                    <h2>
+                <div className="moreInformation__partnere">
+                    <h1 className='moreInformation__header'>
                         Partnere
-                    </h2>
+                    </h1>
 
-                    <div className="partnere_navne">
-                        <p>Anime</p>
-                        <p>World Animal Protection</p>
-                        <p>Fødevarestyrelsen</p>
-                        <p>Faktalink</p>
+                    <div className="moreInformation__partnerenNavne">
+                        <p className='moreInformation__paragraph'>Anime</p>
+                        <p className='moreInformation__paragraph'>World Animal Protection</p>
+                        <p className='moreInformation__paragraph'>Fødevarestyrelsen</p>
+                        <p className='moreInformation__paragraph'>Faktalink</p>
                     </div>
                 </div>
             </div>
 
-            <div className="copyright">
+            <div className="moreInformation__copyright">
                 &copy; 2024 - Foreningen for Dyrevelfærd
             </div>
         </footer>
