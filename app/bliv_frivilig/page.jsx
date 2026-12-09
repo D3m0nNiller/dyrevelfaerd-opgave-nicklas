@@ -37,6 +37,3 @@ export default async function page() {
         </>
     )
 }
-export const metadata = {
-    title: "Adopter"
-}
