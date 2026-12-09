@@ -1,10 +1,16 @@
+import Image from 'next/image'
 import React from 'react'
 
-export default function InformationBlocks({ title, content }) {
+export default function InformationBlocks({ img, imgLink, imgAlt, imgWidth, imgHeight, title, content, extra, beenOn }) {
     return (
-        <div className='information__block'>
-            <h1 className='information__header'>{title}</h1>
-            <p className='information__paragraph'>{content}</p>
-        </div>
+        <>
+            <div className='information__block'>
+                {img && <Image src={imgLink} alt={imgAlt} width={imgWidth} height={imgHeight} />}
+                {title && <h1 className='information__header'>{title}</h1>}
+                {content && <p className='information__paragraph'>{content}</p>}
+                {extra && <p className='information__extra'>{extra}</p>}
+                {beenOn && <p className='information__beenOn'>{beenOn}</p>}
+            </div>
+        </>
     )
 }

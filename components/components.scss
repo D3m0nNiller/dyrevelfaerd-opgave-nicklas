@@ -5,12 +5,15 @@ $information__: ".information__";
 $nyhedsbrev___: ".nyhedsbrev__";
 $dyrenoed__: ".dyrenoed__";
 $moreInformation__: ".moreInformation__";
+$adopt__: ".adopt__";
 
 //Header-----------------------------------------------------------------------------
 #{$navigation__} {
     display: grid;
     grid-template-columns: repeat(5, 1fr);
     margin-left: 25px;
+    margin-right: 55px;
+    margin-top: 1em;
 
     #{$navigation__}image {
         display: grid;
@@ -136,21 +139,55 @@ $moreInformation__: ".moreInformation__";
     gap: 1.4em;
     width: 90%;
 
+    #{$information__}blivFrivillig {
+        grid-column: 1/-1;
+        font-size: 2.6em;
+        font-weight: bold;
+        color: #193F32;
+    }
 
     #{$information__}block {
         background-color: #fff;
         border-radius: 1em;
         padding: 1em;
 
+        img {
+            margin-bottom: 1em;
+            border-radius: 1em;
+        }
+
         #{$information__}header {
             font-size: 1.6rem;
             font-weight: bold;
+            color: #193F32;
         }
 
         #{$information__}paragraph {
             margin-top: 1em;
             margin-bottom: 2em;
             white-space: pre-line;
+            color: #41574C;
+        }
+
+        #{$information__}extra {
+            background-color: #E6EDDF;
+            color: #41574C;
+            padding: 1em;
+            border-radius: 0.7em;
+        }
+    }
+
+    #{$information__}buttonDiv {
+        margin-bottom: 4em;
+        grid-column: -3/-2;
+        place-self: center;
+
+        #{$information__}seeMore {
+            background-color: #193F32;
+            color: #fff;
+            margin: auto;
+            padding: 1em 3em;
+            border-radius: 3em;
         }
     }
 }
@@ -196,10 +233,29 @@ $moreInformation__: ".moreInformation__";
                 border: solid 1px #CCCCCC;
             }
 
+            #{$nyhedsbrev___}nameInput {
+                grid-column: 1/2;
+            }
+
+            #{$nyhedsbrev___}emailInput {
+                grid-column: 2/3;
+                grid-row: 1/2;
+            }
+
             button {
                 background-color: #193F32;
                 color: #fff;
                 border-radius: 3em;
+                grid-row: 1/2;
+                grid-column: -2/-1;
+            }
+
+            #{$nyhedsbrev___}nameError {
+                grid-column: 1/2;
+            }
+
+            #{$nyhedsbrev___}emailError {
+                grid-column: 2/3;
             }
         }
     }
@@ -217,14 +273,14 @@ $moreInformation__: ".moreInformation__";
         padding: 1em;
 
         #{$dyrenoed__}header {
-            font-size: 4em;
+            font-size: 3em;
             font-weight: bold;
         }
 
         #{$dyrenoed__}paragraph {
             color: #F7F6EF;
-            font-size: 1.7em;
-            max-width: 70%;
+            font-size: 1em;
+            max-width: 40%;
         }
     }
 
@@ -239,6 +295,39 @@ $moreInformation__: ".moreInformation__";
     }
 }
 
+#{$adopt__} {
+    background-color: #E6EDDF;
+    display: flex;
+    border-radius: 1em;
+    width: 90%;
+
+    #{$adopt__}textBox {
+        flex: 2;
+        padding: 1em;
+
+        #{$adopt__}header {
+            font-size: 3em;
+            font-weight: bold;
+            color: #193F32;
+        }
+
+        #{$adopt__}paragraph {
+            font-size: 1em;
+            max-width: 70%;
+            color: #41574C;
+        }
+    }
+
+    #{$adopt__}image {
+        flex: 1;
+
+        img {
+            border-top-right-radius: 1em;
+            border-bottom-right-radius: 1em;
+        }
+    }
+}
+
 section {
-    margin: 1.6em auto !important;
+    margin: 1.6em auto;
 }
