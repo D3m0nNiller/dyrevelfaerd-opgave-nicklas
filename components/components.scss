@@ -63,10 +63,9 @@ $adopt__: ".adopt__";
     background-color: #193F32;
     color: #fff;
     grid-template-columns: repeat(2, 1fr);
-    padding: 2em 6em;
+    padding: 2em 9em;
 
     #{$moreInformation__}kontakt {
-        place-self: center;
 
         #{$moreInformation__}header {
             font-size: 1.5em;
@@ -94,7 +93,6 @@ $adopt__: ".adopt__";
     }
 
     #{$moreInformation__}copyright {
-        margin-left: 14.6%;
         margin-top: 8em;
     }
 }
