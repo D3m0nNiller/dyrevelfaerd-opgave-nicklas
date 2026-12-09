@@ -20,6 +20,7 @@ export default async function page() {
             <Head>
                 <title>Bliv Frivillig</title>
             </Head>
+
             <DyrINoed headline="Står du med et dyr i nød" paragraph="Ring til Dyrenes Vagtcentral på 1812 og få råd og hjælp håndering af dyr." imageLink={dyrINoed.url} imageAlt="Hjælpene hånd til et dyr i nød" imageWidth={dyrINoed.width} imageHeight={dyrINoed.height} />
 
 
