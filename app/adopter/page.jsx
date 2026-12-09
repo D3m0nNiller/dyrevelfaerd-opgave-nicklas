@@ -1,7 +1,6 @@
 import AdoptAnimal from '@/components/AdoptAnimal'
 import DyrINoed from '@/components/DyrINoed'
 import FetchData from '@/components/FetchComponent/FetchData'
-import InformationBlocks from '@/components/InformationBlocks'
 import Nyhedsbrev from '@/components/Nyhedsbrev'
 import SeeMore from '@/components/SeeMore'
 import Head from 'next/head'

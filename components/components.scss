@@ -233,10 +233,29 @@ $adopt__: ".adopt__";
                 border: solid 1px #CCCCCC;
             }
 
+            #{$nyhedsbrev___}nameInput {
+                grid-column: 1/2;
+            }
+
+            #{$nyhedsbrev___}emailInput {
+                grid-column: 2/3;
+                grid-row: 1/2;
+            }
+
             button {
                 background-color: #193F32;
                 color: #fff;
                 border-radius: 3em;
+                grid-row: 1/2;
+                grid-column: -2/-1;
+            }
+
+            #{$nyhedsbrev___}nameError {
+                grid-column: 1/2;
+            }
+
+            #{$nyhedsbrev___}emailError {
+                grid-column: 2/3;
             }
         }
     }
