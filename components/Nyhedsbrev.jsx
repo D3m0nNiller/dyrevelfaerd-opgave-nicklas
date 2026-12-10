@@ -1,6 +1,7 @@
 "use client"
 
-import { createPost } from "@/actions/createPost"
+import { CreatePost } from "@/actions/CreatePost"
+import { refresh } from "next/cache"
 import { useState } from "react"
 import { z } from "zod"
 
@@ -14,7 +15,7 @@ export default function Nyhedsbrev({ headline, paragraph, firstInput, secondInpu
     const [errors, setErrors] = useState({})
 
     function handleSubmit(e) {
-        e.preventDefault()
+        // e.preventDefault()
 
         const formData = new FormData(e.target)
 
@@ -31,8 +32,6 @@ export default function Nyhedsbrev({ headline, paragraph, firstInput, secondInpu
         }
 
         setErrors({})
-
-        console.log(validation.data)
     }
 
     return (
@@ -49,7 +48,9 @@ export default function Nyhedsbrev({ headline, paragraph, firstInput, secondInpu
                 </div>
 
                 <div className='nyhedsbrev__formBox'>
-                    <form noValidate onSubmit={handleSubmit} action={createPost} className='nyhedsbrev__form'>
+                    <form noValidate onSubmit={handleSubmit} action={CreatePost} className='nyhedsbrev__form'>
+
+                        <label htmlFor="name" className="sr-only">Name</label>
 
                         <input
                             type="text"
@@ -60,6 +61,8 @@ export default function Nyhedsbrev({ headline, paragraph, firstInput, secondInpu
                         />
 
                         {errors.name && <p className="nyhedsbrev__nameError">{errors.name[0]}</p>}
+
+                        <label htmlFor="email" className="sr-only">Email</label>
 
                         <input
                             type="email"
