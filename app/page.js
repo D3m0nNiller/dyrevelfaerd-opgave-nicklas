@@ -12,7 +12,6 @@ export default async function Home() {
       FetchData("http://localhost:4000/api/v1/adoptsections/1"),
       FetchData("http://localhost:4000/api/v1/assets/12")
     ])
-  console.log(dyrINoed);
 
   return (
     <>

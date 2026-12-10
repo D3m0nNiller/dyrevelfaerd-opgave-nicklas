@@ -245,10 +245,12 @@ $adopt__: ".adopt__";
 
             #{$nyhedsbrev___}nameError {
                 grid-column: 1/2;
+                color: #f00;
             }
 
             #{$nyhedsbrev___}emailError {
                 grid-column: 2/3;
+                color: #f00;
             }
         }
     }
