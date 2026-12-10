@@ -1,5 +1,6 @@
 "use client"
 
+import { createPost } from "@/actions/createPost"
 import { useState } from "react"
 import { z } from "zod"
 
@@ -48,7 +49,7 @@ export default function Nyhedsbrev({ headline, paragraph, firstInput, secondInpu
                 </div>
 
                 <div className='nyhedsbrev__formBox'>
-                    <form noValidate onSubmit={handleSubmit} className='nyhedsbrev__form'>
+                    <form noValidate onSubmit={handleSubmit} action={createPost} className='nyhedsbrev__form'>
 
                         <input
                             type="text"
