@@ -15,6 +15,8 @@ export default function SeeMore({ animals = [], limit = 3 }) {
             {visibleAnimals.map(animal => (
                 <InformationBlocks
                     key={animal.id}
+                    animalLink="adopter"
+                    id={animal.id}
                     img={true}
                     imgLink={animal.asset.url}
                     imgAlt="Dyr hos os"

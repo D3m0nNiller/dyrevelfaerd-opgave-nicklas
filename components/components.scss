@@ -6,21 +6,17 @@ $nyhedsbrev___: ".nyhedsbrev__";
 $dyrenoed__: ".dyrenoed__";
 $moreInformation__: ".moreInformation__";
 $adopt__: ".adopt__";
+$details__: ".details__";
 
 //Header-----------------------------------------------------------------------------
 #{$navigation__} {
     display: grid;
-    grid-template-columns: repeat(5, 1fr);
-    margin-left: 25px;
-    margin-right: 55px;
-    margin-top: 1em;
+    grid-template-columns: repeat(2, 1fr);
+    margin: 1em auto;
+    width: 90%;
 
     #{$navigation__}image {
         display: grid;
-        grid-template-columns: repeat(5, 1fr);
-        grid-template-rows: 1fr;
-        grid-column: 1/3;
-        margin-left: 40px;
 
         img {
             grid-column: 1 / 1;
@@ -37,20 +33,22 @@ $adopt__: ".adopt__";
     }
 
     #{$navigation__}links {
-        grid-column: 5/-1;
-        display: grid;
+        display: flex;
 
         #{$navigation__}linksList {
-            grid-auto-flow: column;
-            align-content: center;
-            display: grid;
-            color: #193F32;
+            color: #193f32;
+            justify-content: space-evenly;
+            align-items: center;
+            display: flex;
+            margin-left: auto;
+            gap: 2em;
 
             a.active {
                 text-decoration: underline;
                 text-decoration-thickness: 2px;
                 text-underline-position: under;
                 text-decoration-color: #193F32;
+                text-underline-offset: 10px;
             }
 
         }
@@ -63,10 +61,9 @@ $adopt__: ".adopt__";
     background-color: #193F32;
     color: #fff;
     grid-template-columns: repeat(2, 1fr);
-    padding: 2em 6em;
+    padding: 2em 9em;
 
     #{$moreInformation__}kontakt {
-        place-self: center;
 
         #{$moreInformation__}header {
             font-size: 1.5em;
@@ -94,7 +91,6 @@ $adopt__: ".adopt__";
     }
 
     #{$moreInformation__}copyright {
-        margin-left: 14.6%;
         margin-top: 8em;
     }
 }
@@ -252,10 +248,12 @@ $adopt__: ".adopt__";
 
             #{$nyhedsbrev___}nameError {
                 grid-column: 1/2;
+                color: #f00;
             }
 
             #{$nyhedsbrev___}emailError {
                 grid-column: 2/3;
+                color: #f00;
             }
         }
     }
@@ -328,6 +326,66 @@ $adopt__: ".adopt__";
     }
 }
 
+#{$details__} {
+    max-width: 90%;
+    background-color: #193F32;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    border-radius: 1em;
+
+    #{$details__}imageBox {
+        margin-bottom: 1em;
+        grid-column: -3/-2;
+
+        img {
+            margin: auto;
+        }
+    }
+
+    #{$details__}nameAge {
+        grid-column: 2/3;
+        display: flex;
+        justify-content: space-between;
+        margin-bottom: 1em;
+        color: #fff;
+    }
+
+    #{$details__}description {
+        grid-column: 2/3;
+        margin-bottom: 1em;
+        color: #fff;
+    }
+}
+
 section {
     margin: 1.6em auto;
+}
+
+.loader-imageBox,
+.loader-nameAge,
+.loader-description {
+    background:
+        linear-gradient(90deg, #0001 33%, #0005 50%, #0001 66%) #f2f2f2;
+    background-size: 300% 100%;
+    animation: loading 1s infinite linear;
+    background-color: unset;
+    border-radius: 1em;
+}
+
+.loader-imageBox {
+    height: 15em;
+}
+
+.loader-nameAge {
+    height: 2em;
+}
+
+.loader-description {
+    height: 6em;
+}
+
+@keyframes loading {
+    0% {
+        background-position: right
+    }
 }

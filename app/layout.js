@@ -3,6 +3,7 @@ import "./globals.css";
 import Footer from "@/components/Footer";
 import Header from "@/components/Header";
 import "../components/components.scss"
+import { Suspense } from "react";
 
 const geistSans = Inter({
   variable: "--font-inter-sans",
@@ -27,7 +28,9 @@ export default function RootLayout({ children }) {
     >
 
       <body className="min-h-full flex flex-col">
-        <Header />
+        <Suspense fallback={null}>
+          <Header />
+        </Suspense>
         <main>
           {children}
         </main>

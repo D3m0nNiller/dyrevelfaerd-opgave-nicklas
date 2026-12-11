@@ -1,38 +1,18 @@
+
 "use client"
 
-import { useState } from "react"
-import { z } from "zod"
-
-const formSchema = z.object({
-    name: z.string().trim().min(2, "Navnet skal mindst være 2 tegn"),
-    email: z.string().trim().email("Indtast en gyldig emailadresse")
-})
+import { CreatePost } from "@/actions/CreatePost"
+import { useActionState } from "react"
 
 export default function Nyhedsbrev({ headline, paragraph, firstInput, secondInput, button }) {
 
-    const [errors, setErrors] = useState({})
-
-    function handleSubmit(e) {
-        e.preventDefault()
-
-        const formData = new FormData(e.target)
-
-        const data = {
-            name: formData.get("name"),
-            email: formData.get("email")
-        }
-
-        const validation = formSchema.safeParse(data)
-
-        if (!validation.success) {
-            setErrors(validation.error.flatten().fieldErrors)
-            return
-        }
-
-        setErrors({})
-
-        console.log(validation.data)
+    const initialState = {
+        name: "",
+        email: "",
+        errors: {},
     }
+
+    const [state, formAction, isPending] = useActionState(CreatePost, initialState)
 
     return (
         <>
@@ -48,7 +28,9 @@ export default function Nyhedsbrev({ headline, paragraph, firstInput, secondInpu
                 </div>
 
                 <div className='nyhedsbrev__formBox'>
-                    <form noValidate onSubmit={handleSubmit} className='nyhedsbrev__form'>
+                    <form noValidate action={formAction} className='nyhedsbrev__form'>
+
+                        <label htmlFor="name" className="sr-only">Name</label>
 
                         <input
                             type="text"
@@ -56,9 +38,16 @@ export default function Nyhedsbrev({ headline, paragraph, firstInput, secondInpu
                             id="name"
                             placeholder={firstInput}
                             className="nyhedsbrev__nameInput"
+                            defaultValue={state.name}
                         />
 
-                        {errors.name && <p className="nyhedsbrev__nameError">{errors.name[0]}</p>}
+                        {state.errors?.name && (
+                            <p className="nyhedsbrev__nameError">
+                                {state.errors.name[0]}
+                            </p>
+                        )}
+
+                        <label htmlFor="email" className="sr-only">Email</label>
 
                         <input
                             type="email"
@@ -66,11 +55,20 @@ export default function Nyhedsbrev({ headline, paragraph, firstInput, secondInpu
                             id="email"
                             placeholder={secondInput}
                             className="nyhedsbrev__emailInput"
+                            defaultValue={state.email}
                         />
 
-                        {errors.email && <p className="nyhedsbrev__emailError">{errors.email[0]}</p>}
+                        {state.errors?.email && (
+                            <p className="nyhedsbrev__emailError">
+                                {state.errors.email[0]}
+                            </p>
+                        )}
 
-                        <button type="submit">{button}</button>
+                        {state.message && <p>{state.message}</p>}
+
+                        <button type="submit" disabled={isPending}>
+                            {isPending ? "Sender..." : button}
+                        </button>
 
                     </form>
                 </div>
