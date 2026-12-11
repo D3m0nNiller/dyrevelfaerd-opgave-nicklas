@@ -9,7 +9,7 @@ export default function Header() {
     const pathname = usePathname()
     return (
         <header className='navigation__'>
-            <div className='navigation__image'>
+            <Link href="/" className='navigation__image'>
                 <Image
                     src={logo}
                     alt='Logo'
@@ -17,7 +17,7 @@ export default function Header() {
                     width={48}
                 />
                 <h2 className='navigation__header'>Foreningen for Dyrevelfærd</h2>
-            </div>
+            </Link>
 
             <nav className='navigation__links'>
                 <ul className='navigation__linksList'>

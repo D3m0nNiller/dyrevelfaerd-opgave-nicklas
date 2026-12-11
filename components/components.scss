@@ -17,6 +17,7 @@ $details__: ".details__";
 
     #{$navigation__}image {
         display: grid;
+        margin-right: auto;
 
         img {
             grid-column: 1 / 1;

@@ -2,7 +2,7 @@
 import { Suspense } from 'react'
 import FetchData from '@/components/FetchComponent/FetchData'
 import Image from 'next/image'
-import DetailsLoading from '@/loadingSuspense/loadingComponent'
+import DetailsLoading from '@/loadingSuspense/loadingComponents'
 
 async function getAnimal(id) {
     "use cache"
