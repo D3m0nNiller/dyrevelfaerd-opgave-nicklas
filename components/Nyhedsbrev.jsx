@@ -2,7 +2,7 @@
 "use client"
 
 import { CreatePost } from "@/actions/CreatePost"
-import { useActionState, useEffect } from "react"
+import { useActionState } from "react"
 
 export default function Nyhedsbrev({ headline, paragraph, firstInput, secondInput, button }) {
 
@@ -13,11 +13,6 @@ export default function Nyhedsbrev({ headline, paragraph, firstInput, secondInpu
     }
 
     const [state, formAction, isPending] = useActionState(CreatePost, initialState)
-
-    useEffect(() => {
-        console.log("CLIENT: State updated:", state)
-        console.log("CLIENT: Is pending:", isPending)
-    }, [state, isPending])
 
     return (
         <>
