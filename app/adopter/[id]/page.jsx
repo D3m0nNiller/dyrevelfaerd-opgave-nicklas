@@ -2,6 +2,7 @@
 import { Suspense } from 'react'
 import FetchData from '@/components/FetchComponent/FetchData'
 import Image from 'next/image'
+import DetailsLoading from '@/loadingSuspense/loadingComponent'
 
 async function getAnimal(id) {
     "use cache"
@@ -11,7 +12,7 @@ async function getAnimal(id) {
 
 export default function Page({ params }) {
     return (
-        <Suspense fallback={<p>Loading animal...</p>}>
+        <Suspense fallback={<DetailsLoading />}>
             <AnimalDetails params={params} />
         </Suspense>
     )

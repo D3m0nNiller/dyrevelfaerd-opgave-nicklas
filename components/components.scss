@@ -359,3 +359,32 @@ $details__: ".details__";
 section {
     margin: 1.6em auto;
 }
+
+.loader-imageBox,
+.loader-nameAge,
+.loader-description {
+    background:
+        linear-gradient(90deg, #0001 33%, #0005 50%, #0001 66%) #f2f2f2;
+    background-size: 300% 100%;
+    animation: loading 1s infinite linear;
+    background-color: unset;
+    border-radius: 1em;
+}
+
+.loader-imageBox {
+    height: 15em;
+}
+
+.loader-nameAge {
+    height: 2em;
+}
+
+.loader-description {
+    height: 6em;
+}
+
+@keyframes loading {
+    0% {
+        background-position: right
+    }
+}
