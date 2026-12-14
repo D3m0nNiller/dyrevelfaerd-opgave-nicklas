@@ -3,7 +3,7 @@ import React from 'react'
 
 export default function AdminAnimalRow({ imgAlt, imgLink, imgHeight, imgWidth, animalName, firstButton, secondButton }) {
     return (
-        <section className='edit__'>
+        <>
             <div className='edit__leftSide'>
                 <div className='edit__imgBox'>
                     <Image
@@ -23,6 +23,6 @@ export default function AdminAnimalRow({ imgAlt, imgLink, imgHeight, imgWidth, a
                 <button type="button" className='edit__firstButton'>{firstButton}</button>
                 <button type="button" className='edit__secondButton'>{secondButton}</button>
             </div>
-        </section>
+        </>
     )
 }
