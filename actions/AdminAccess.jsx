@@ -2,6 +2,8 @@
 "use server"
 
 import { z } from "zod";
+import { cookies } from "next/headers";
+import { redirect } from "next/navigation";
 
 const formSchema = z.object({
     password: z.string().max(4).min(4, "Skriv det korrekte password"),
@@ -12,6 +14,8 @@ export default async function AdminAccess(prevState, formData) {
     const username = formData.get('username')
     const password = formData.get('password')
     console.log(username, password);
+
+    const cookieStore = await cookies()
 
     const validation = formSchema.safeParse({
         password,
@@ -37,10 +41,6 @@ export default async function AdminAccess(prevState, formData) {
         )
     })
 
-    // console.log(adminResponse, data);
-    // return { username, password, errors }
-
-
     if (!adminResponse.ok) {
         return {
             username,
@@ -49,6 +49,12 @@ export default async function AdminAccess(prevState, formData) {
         }
     }
     const data = await adminResponse.json()
-    return { username, password, errors: {}, message: "Du er logget ind" }
+    cookieStore.set("accessToken", data.token, {
+        maxAge: 60 * 60,
+        httpOnly: true,
+        secure: process.env.NODE_ENV === "production",
+        sameSite: "strict"
+    })
+
+    redirect("/admin")
 }
-// token: data.token
