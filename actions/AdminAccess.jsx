@@ -13,7 +13,6 @@ const formSchema = z.object({
 export default async function AdminAccess(prevState, formData) {
     const username = formData.get('username')
     const password = formData.get('password')
-    console.log(username, password);
 
     const cookieStore = await cookies()
 
