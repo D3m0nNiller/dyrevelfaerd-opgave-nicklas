@@ -469,6 +469,28 @@ section {
     cursor: pointer;
 }
 
+.admin {
+    display: flex;
+    justify-content: space-between;
+    max-width: 95%;
+    margin: auto;
+    align-items: center;
+    margin-top: 20px;
+
+    h1 {
+        color: #193F32;
+        font-size: 1.8rem;
+        font-weight: bold;
+    }
+
+    button {
+        background-color: #193F32;
+        color: #fff;
+        padding: 0.4rem 1.2rem;
+        border-radius: 3rem;
+    }
+}
+
 .loader-imageBox,
 .loader-nameAge,
 .loader-description {

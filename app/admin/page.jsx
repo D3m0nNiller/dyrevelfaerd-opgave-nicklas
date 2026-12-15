@@ -16,7 +16,7 @@ export default async function Adminpage() {
 
     return (
         <>
-            <div>
+            <div className="admin">
                 <h1>Admin</h1>
                 <button type="button">Tilføj dyr</button>
             </div>
