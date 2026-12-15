@@ -5,7 +5,7 @@ import logo from '@/img/logo.png'
 import Link from 'next/link'
 import { usePathname } from 'next/navigation'
 
-export default function Header() {
+export default function Header({ logout }) {
     const pathname = usePathname()
     return (
         <header className='navigation__'>
@@ -30,6 +30,12 @@ export default function Header() {
                     <Link href="/adopter" className={pathname.startsWith("/adopter") ? "active" : ""}>
                         Adopter et dyr
                     </Link>
+
+                    {(logout || pathname.startsWith("/admin")) && (
+                        <button className="logout">
+                            Logout
+                        </button>
+                    )}
                 </ul>
             </nav>
         </header>
