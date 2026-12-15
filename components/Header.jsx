@@ -4,6 +4,7 @@ import Image from 'next/image'
 import logo from '@/img/logo.png'
 import Link from 'next/link'
 import { usePathname } from 'next/navigation'
+import Logout from '@/actions/Logout'
 
 export default function Header({ logout }) {
     const pathname = usePathname()
@@ -16,7 +17,7 @@ export default function Header({ logout }) {
                     height={48}
                     width={48}
                 />
-                <h2 className='navigation__header'>Foreningen for Dyrevelfærd</h2>
+                <h1 className='navigation__header'>Foreningen for Dyrevelfærd</h1>
             </Link>
 
             <nav className='navigation__links'>
@@ -32,9 +33,11 @@ export default function Header({ logout }) {
                     </Link>
 
                     {(logout || pathname.startsWith("/admin")) && (
-                        <button className="logout">
-                            Logout
-                        </button>
+                        <form action={Logout}>
+                            <button type="submit" className="logout">
+                                Logout
+                            </button>
+                        </form>
                     )}
                 </ul>
             </nav>

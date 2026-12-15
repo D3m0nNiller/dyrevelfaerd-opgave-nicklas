@@ -1,5 +1,4 @@
 import Image from 'next/image'
-import Link from 'next/link'
 import React from 'react'
 
 export default function AdminAnimalRow({ imgAlt, imgLink, imgHeight, imgWidth, animalName, firstButton, secondButton }) {
@@ -18,8 +17,8 @@ export default function AdminAnimalRow({ imgAlt, imgLink, imgHeight, imgWidth, a
                 {animalName}
             </h1>
 
-            <Link href="/admin" type="button" className='edit__firstButton'>{firstButton}</Link>
-            <Link href="/admin" type="button" className='edit__secondButton'>{secondButton}</Link>
+            <button type="button" className='edit__firstButton'>{firstButton}</button>
+            <button type="button" className='edit__secondButton'>{secondButton}</button>
         </article>
     )
 }
