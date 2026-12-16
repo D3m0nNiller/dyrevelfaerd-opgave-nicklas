@@ -412,6 +412,7 @@ $edit__: ".edit__";
     display: grid;
     row-gap: 1em;
     grid-template-columns: repeat(1, 1fr);
+    max-width: 96%;
 
     #{$edit__}row {
         display: flex;
@@ -419,7 +420,7 @@ $edit__: ".edit__";
         align-items: center;
         padding: 0.75rem;
         border: 1px solid #D5DFD1;
-        width: 95%;
+        width: 94%;
         border-radius: 1em;
         margin: auto;
         background-color: #fff;
@@ -474,7 +475,7 @@ section {
 .admin {
     display: flex;
     justify-content: space-between;
-    max-width: 95%;
+    max-width: 90%;
     margin: auto;
     align-items: center;
     margin-top: 20px;
@@ -488,7 +489,7 @@ section {
     button {
         background-color: #193F32;
         color: #fff;
-        padding: 0.4rem 1.2rem;
+        padding: .6rem 2.4rem;
         border-radius: 3rem;
         cursor: pointer;
     }
