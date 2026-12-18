@@ -1,14 +1,8 @@
 
 import { Suspense } from 'react'
-import FetchData from '@/components/FetchComponent/FetchData'
 import Image from 'next/image'
-import DetailsLoading from '@/loadingSuspense/loadingComponent'
-
-async function getAnimal(id) {
-    "use cache"
-
-    return await FetchData(`http://localhost:4000/api/v1/animals/${id}`)
-}
+import DetailsLoading from '@/loadingSuspense/loadingComponents'
+import { getAnimal } from '@/data/animals'
 
 export default function Page({ params }) {
     return (
@@ -20,6 +14,8 @@ export default function Page({ params }) {
 
 async function AnimalDetails({ params }) {
     const { id } = await params
+
+    await getAnimal()
 
     const animalId = await getAnimal(id)
 
@@ -40,7 +36,7 @@ async function AnimalDetails({ params }) {
                 </h1>
 
                 <p className='details__age'>
-                    {animalId.age}
+                    {animalId.age} år gammel
                 </p>
             </div>
 

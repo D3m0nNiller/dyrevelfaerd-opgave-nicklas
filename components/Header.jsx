@@ -5,19 +5,19 @@ import logo from '@/img/logo.png'
 import Link from 'next/link'
 import { usePathname } from 'next/navigation'
 
-export default function Header() {
+export default function Header({ logout }) {
     const pathname = usePathname()
     return (
         <header className='navigation__'>
-            <div className='navigation__image'>
+            <Link href="/" className='navigation__image'>
                 <Image
                     src={logo}
                     alt='Logo'
                     height={48}
                     width={48}
                 />
-                <h2 className='navigation__header'>Foreningen for Dyrevelfærd</h2>
-            </div>
+                <h1 className='navigation__header'>Foreningen for Dyrevelfærd</h1>
+            </Link>
 
             <nav className='navigation__links'>
                 <ul className='navigation__linksList'>
@@ -30,6 +30,12 @@ export default function Header() {
                     <Link href="/adopter" className={pathname.startsWith("/adopter") ? "active" : ""}>
                         Adopter et dyr
                     </Link>
+
+                    {(logout || pathname.startsWith("/admin")) && (
+                        <button type="submit" className="logout" commandfor="logout-question" command="show-modal">
+                            Logout
+                        </button>
+                    )}
                 </ul>
             </nav>
         </header>
