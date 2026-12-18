@@ -1,15 +1,8 @@
-import AdminAnimalRow from "@/components/AdminAnimalRow";
-import FetchData from "@/components/FetchComponent/FetchData";
+import AdminAnimals from "@/components/AdminAnimals";
 import { requirePageUser } from "@/lib/auth/permissions";
 import Logout from '@/actions/Logout'
 import DialogForm from "@/components/DialogForm";
-
-async function getAnimalData() {
-    "use cache"
-    return Promise.all([
-        FetchData("http://localhost:4000/api/v1/animals"),
-    ]);
-}
+import { getAnimalData } from "@/data/animals";
 
 export default async function Adminpage() {
 
@@ -23,18 +16,14 @@ export default async function Adminpage() {
                 <button type="button" commandfor="rediger_tilfoej" command="show-modal">Tilføj dyr</button>
             </div>
 
-            <section className='edit__'>
-                {animals.map(animal => (
-                    <AdminAnimalRow key={animal.id} imgAlt={animal.name} imgHeight={animal.asset.height} imgLink={animal.asset.url} imgWidth={animal.asset.width} animalName={animal.name} firstButton="Redigér" secondButton="Slet" />
-                ))}
-            </section>
+            <AdminAnimals animals={animals} />
 
-            <dialog id="logout-question">
+            <dialog id="logout-question" className="dialogs">
                 <h1>Er du sikker på du ville logge ud?</h1>
 
-                <div>
+                <div className="dialog-buttons">
                     <button command="close" commandfor="logout-question">
-                        Nej
+                        Fortryd
                     </button>
 
                     <form action={Logout}>
@@ -45,7 +34,7 @@ export default async function Adminpage() {
                 </div>
             </dialog>
 
-            <DialogForm />
+            <DialogForm formDescription="Tilføj dyr" name="Navn" age="Alder" imgID="Billed Id" cancel="Fortryd" finish="Tilføj" />
         </>
     )
 }

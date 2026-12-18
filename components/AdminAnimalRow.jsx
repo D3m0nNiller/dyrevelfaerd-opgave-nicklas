@@ -1,23 +1,24 @@
-import Image from 'next/image'
-import React from 'react'
+"use client"
 
-export default function AdminAnimalRow({ imgAlt, imgLink, imgHeight, imgWidth, animalName, firstButton, secondButton }) {
+import Image from 'next/image'
+
+export default function AdminAnimalRow({ animal, onEdit, firstButton, secondButton }) {
     return (
         <article className='edit__row'>
             <div className='edit__imgBox'>
                 <Image
-                    src={imgLink}
-                    alt={imgAlt}
-                    width={imgWidth}
-                    height={imgHeight}
+                    src={animal.asset.url}
+                    alt={animal.name}
+                    width={animal.asset.width ?? 600}
+                    height={animal.asset.height ?? 600}
                 />
             </div>
 
             <h1 className='edit__name'>
-                {animalName}
+                {animal.name}
             </h1>
 
-            <button type="button" className='edit__firstButton'>{firstButton}</button>
+            <button type="button" command="show-modal" commandfor="editAnimal" onClick={() => onEdit(animal)} className='edit__firstButton'>{firstButton}</button>
             <button type="button" className='edit__secondButton'>{secondButton}</button>
         </article>
     )
